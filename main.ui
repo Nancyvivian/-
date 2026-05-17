@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>950</width>
+    <height>914</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>基于机器视觉的路面缺陷识别系统</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_main">
+    <item>
+     <widget class="QFrame" name="topFrame">
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_top">
+       <item row="0" column="0">
+        <widget class="QPushButton" name="btn_load">
+         <property name="text">
+          <string>🖼图片输入</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QPushButton" name="btn_video">
+         <property name="text">
+          <string>🎬视频输入</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="2">
+        <widget class="QPushButton" name="btn_camera">
+         <property name="text">
+          <string>🚀实时识别</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="3">
+        <widget class="QPushButton" name="btn_external_camera">
+         <property name="text">
+          <string>📷外部摄像头</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="0" colspan="2">
+        <widget class="QPushButton" name="btn_detect">
+         <property name="text">
+          <string>🔴开始识别</string>
+         </property>
+        </widget>
+       </item>
+       <item row="1" column="2" colspan="2">
+        <widget class="QPushButton" name="btn_exit">
+         <property name="text">
+          <string>🛑停止识别</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_center">
+      <item>
+       <widget class="QGroupBox" name="group_input">
+        <property name="title">
+         <string>输入图像 / 视频</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_input">
+         <item>
+          <widget class="QLabel" name="label_input">
+           <property name="minimumSize">
+            <size>
+             <width>520</width>
+             <height>520</height>
+            </size>
+           </property>
+           <property name="styleSheet">
+            <string>
+background-color: rgb(53, 46, 46);
+color: white;
+border: 2px solid gray;
+            </string>
+           </property>
+           <property name="text">
+            <string>原始输入画面</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_bottom">
+      <item>
+       <widget class="QGroupBox" name="group_info">
+        <property name="title">
+         <string>检测信息</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_info">
+         <item>
+          <widget class="QLabel" name="label_fps">
+           <property name="text">
+            <string>FPS：0</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label_confidence">
+           <property name="text">
+            <string>置信度：0%</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label_defect">
+           <property name="text">
+            <string>病害类别：None</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLabel" name="label_count">
+           <property name="text">
+            <string>检测数量：0</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="group_log">
+        <property name="title">
+         <string>系统日志</string>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout_log">
+         <item>
+          <widget class="QTextBrowser" name="textBrowser_log">
+           <property name="minimumSize">
+            <size>
+             <width>800</width>
+             <height>180</height>
+            </size>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>950</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
